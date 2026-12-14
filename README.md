@@ -5,7 +5,8 @@
 <h1 align="center">Backwatch™ for Mac</h1>
 
 <p align="center"><b>Your YouTube watch history, finally organized.</b><br>
-Every video you've watched, sorted into folders on your own Mac. Private. No account. No subscription.</p>
+Every video you've watched, sorted into folders on your own Mac. Private. No account. No subscription.<br>
+Organize, search and archive your entire YouTube watch history from your Google Takeout file.</p>
 
 <p align="center">
   <a href="https://github.com/Backwatcher/backwatch-releases/releases/latest/download/Backwatch-Mac.dmg"><img src="https://img.shields.io/badge/Download%20free%20for%20Mac-Backwatch--Mac.dmg-F5C518?style=for-the-badge&logo=apple&logoColor=black&labelColor=1f2430" alt="Download free for Mac"></a>

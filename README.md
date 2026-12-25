@@ -67,7 +67,7 @@ The free version shows your **newest 50 videos** with real folders and counts, s
 
 ## Good to know
 
-- **Mac:** macOS 12 or newer. Tested on Intel Macs. Apple-chip Macs aren't tested yet, so try the free version first.
+- **Mac:** macOS 12 or newer. Works on Apple Silicon and Intel Macs.
 - **First time you open it,** your Mac asks you to trust Backwatch (System Settings → Privacy & Security → Open Anyway), and again after each update. The Start Here page shows exactly where to click.
 - Backwatch organizes the history **Google has kept for you.** If you watch without signing in, or turned history off, there may be little to import.
 - Google doesn't share how long you watched, so Backwatch counts videos, never "time spent".

@@ -8,6 +8,29 @@ Like every update, your Mac asks once before opening the new version: go to **Sy
 
 ---
 
+## Backwatch 0.9.258 (December 2026)
+
+**Added**
+- **Calendar.** Every day of a year as a small square, purple for days with a few videos, then yellow and orange, red for your busiest days. Click a day to see what you watched, as a list or by folder. Below it, open any year, then a month, then a day.
+- **Locked folders.** Right-click (or Control-click) a folder → **Lock folder…**. Its videos stay hidden everywhere in Backwatch (the folder list, All videos, search, the Calendar, Your Story) until you unlock it. Each folder opens with **Touch ID** (or your Mac's login password) or **a password just for Backwatch**, your choice each time you lock one. Folders lock again when Backwatch quits, or right away with **Lock now**. Forgot the password? Your Mac's login password sets a new one. A lock keeps other people using your Mac out of a folder; it doesn't scramble the library file itself.
+- **Try it with sample videos.** A brand-new, empty Backwatch can show a made-up library first, so you can look around before you get your Google Takeout file. It never touches your own library.
+- **Folder locks** in Settings: how many folders are locked, and a way to change how they open.
+
+**Improved**
+- **The free version shows your newest 100 videos** (was 50), with all your real folders and counts.
+- Every video shows its **date and time** on the right; lists sort by both. The line under a title no longer repeats the date.
+- The **Back** button says where it goes, like "Back to Calendar".
+- More choices when you right-click a folder: **Open** and **Show as List / Show as Folders**; on a channel folder, **All videos from this channel**.
+- The user guide covers the Calendar and locked folders.
+
+**Fixed**
+- Scrolling back to the top of a list left the first row half hidden.
+- Control-click on a folder opened it instead of showing its menu.
+
+Works on Macs with Apple chips and Intel chips (macOS 12 or later).
+
+---
+
 ## Backwatch 0.9.250 (November 2026)
 
 **Added**

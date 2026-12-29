@@ -63,11 +63,11 @@ Your history stays on your computer. No account, no cloud, nothing uploaded. Bac
 
 ## Try it free, then unlock it
 
-The free version shows your **newest 50 videos** with real folders and counts, so you can see what Backwatch does with your own history. Love it? [Get your serial for $14.99](https://backwatcher.gumroad.com/l/backwatch), one time, no subscription. It arrives by email and unlocks everything.
+The free version shows your **newest 100 videos** with real folders and counts, so you can see what Backwatch does with your own history. Love it? [Get your serial for $14.99](https://backwatcher.gumroad.com/l/backwatch), one time, no subscription. It arrives by email and unlocks everything.
 
 ## Good to know
 
-- **Mac:** macOS 12 or newer. Works on Apple Silicon and Intel Macs.
+- **Mac:** macOS 12 or newer. Tested on Intel Macs. Apple-chip Macs aren't tested yet, so try the free version first.
 - **First time you open it,** your Mac asks you to trust Backwatch (System Settings → Privacy & Security → Open Anyway), and again after each update. The Start Here page shows exactly where to click.
 - Backwatch organizes the history **Google has kept for you.** If you watch without signing in, or turned history off, there may be little to import.
 - Google doesn't share how long you watched, so Backwatch counts videos, never "time spent".
@@ -75,7 +75,7 @@ The free version shows your **newest 50 videos** with real folders and counts, s
 
 ## What's new
 
-**Latest: Backwatch 0.9.250** — Liked videos, Search history, Playlists, Quick sort, move many videos at once, little status lights, a Scams and Alerts folder, an English button for Russian videos, a smarter sort button, Check for duplicates, Import history, and an automatic update check. See the full [version history](VERSION-HISTORY.md) for every change, and how to update without losing anything.
+**Latest: Backwatch 0.9.258**: a Calendar of everything you watched, locked folders with Touch ID or a password, the time of day for every video, sample videos to try before you import, and a bigger free version (your newest 100 videos). See the full [version history](VERSION-HISTORY.md) for every change, and how to update without losing anything.
 
 ## Help
 
